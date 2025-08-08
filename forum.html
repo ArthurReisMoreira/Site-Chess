@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fórum - Comunidade Chess.com</title>
+    <link rel="stylesheet" href="css's/forum_css.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        function adicionarComentario() {
+            var comentario = document.getElementById('comentario').value;
+            
+            if (comentario.trim() !== '') {
+                var novoComentario = document.createElement('p');
+                novoComentario.innerHTML = "<strong>Você:</strong> " + comentario;
+                
+                document.getElementById('comentarios-exibidos').appendChild(novoComentario);
+                
+                document.getElementById('comentario').value = '';
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <h1 class="fogo-hover">Fórum - Comunidade Chess.com</h1>
+        </div>
+        <img src="fotos/chess.jpg" alt="chessLogo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+                <li><a href="forum.html">Fórum</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="comentarios">
+        <h2>Comentários dos Membros</h2>
+        <form action="javascript:void(0);" method="post" onsubmit="adicionarComentario()">
+            <label for="comentario">Deixe seu comentário:</label>
+            <textarea id="comentario" name="comentario" rows="4" required></textarea>
+            <input type="submit" value="Postar Comentário">
+        </form>
+        
+        <div id="comentarios-exibidos" class="comentarios-exibidos">
+            <p><strong>Magnus Carlsen:</strong> O que acharam da última partida que joguei com o Nakamura? Aquela que eu ganhei...</p>
+            <p><strong>Hikaru Nakamura:</strong> Você tava de Hack! Não é possível alguém ser tão bom assim!</p>
+        </div>
+    </section>
+
+
+    <footer class="fim">
+        <p>Contate-nos: fadechess@gmail.com</p>
+        <div>
+            <a href="https://www.instagram.com/wwwchesscom/">Instagram</a> |
+            <a href="https://www.facebook.com/chess">Facebook</a> 
+            
+        </div>
+        <p ><i>©Copyright chess.company</i></p>
+    </footer>
+</body>
+</html>

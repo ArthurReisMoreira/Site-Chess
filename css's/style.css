@@ -1,0 +1,132 @@
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color:#032804;
+    color: #0c9b70;
+    margin: 0;
+    padding: 0;
+}
+h2, p{
+    color: aliceblue;
+    margin:30px;
+}
+header {
+    background-color: #138a06;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.banner {
+    background-color: #055c1f;
+    text-align: center;
+    padding: 50px 0;
+}
+
+.banner img {
+    max-width: 60%;
+    height: auto;
+}
+
+.btn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #218838;
+}
+
+.descricao {
+    padding: 20px;
+    text-align: center;
+}
+.fim {
+    text-align: center;
+    margin: 50px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+a{
+    color:cadetblue;
+}
+
+.fim div {
+    margin-top: 6px;
+}
+
+
+
+
+
+
+
+.fogo-hover {
+    position: relative;
+    z-index: 1;
+    transition: 0.3s ease-in-out;
+  }
+  
+  .fogo-hover::before,
+  .fogo-hover::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    background: radial-gradient(circle at center, rgba(255, 140, 0, 0.6), transparent 70%);
+    border-radius: 50%;
+    z-index: -1;
+    opacity: 0;
+    pointer-events: none;
+    animation: fogo 1s infinite linear;
+  }
+  
+  .fogo-hover::after {
+    animation-delay: 0.3s;
+  }
+  
+  .fogo-hover:hover::before,
+  .fogo-hover:hover::after {
+    opacity: 1;
+  }
+  
+  /* Animação do fogo */
+  @keyframes fogo {
+    0% {
+      transform: scale(1) translateY(0);
+      opacity: 0.6;
+    }
+    50% {
+      transform: scale(1.2) translateY(-10px);
+      opacity: 0.4;
+    }
+    100% {
+      transform: scale(1.4) translateY(-20px);
+      opacity: 0;
+    }
+  }
